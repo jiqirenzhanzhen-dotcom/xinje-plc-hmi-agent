@@ -75,11 +75,11 @@ structured specification checks. In return I can provide concrete,
 reproducible feedback on long-context code generation, tool use, and
 reasoning about concurrent timing logic in industrial control code.
 
-## Screenshots
+## What is not published here
 
-HMI screens from generated projects live in [`screenshots/`](screenshots/).
-No customer projects, customer names or production parameters are published
-in this repository.
+This repository documents the system and its evaluation method. Customer
+projects, customer names, production parameters, core audit rules and
+generated machine programs are not published here.
 
 ## Contact
 
